@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sachin's Bookstore</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            background-image: url("https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=1350&q=80");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        header {
+            background: rgba(76, 175, 80, 0.9);
+            color: white;
+            padding: 15px;
+        }nav {
+            margin: 15px 0;
+        }
+
+        nav a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 5px 10px;
+            border-radius: 4px;
+        }
+
+        section {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 20px;
+            margin: 20px auto;
+            width: 70%;
+            border-radius: 5px;
+        }
+
+        .books {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .books img {
+            width: 120px;
+            height: 180px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        form {
+            margin-top: 20px;
+        }
+
+        input {
+            margin: 5px;
+            padding: 8px;
+            width: 200px;
+        }
+
+        button {
+            padding: 8px 15px;
+            background: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        button:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Sachin's Bookstore</h1>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Books</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <section>
+        <h2>Discover a World of Books</h2>
+        <p>Explore our diverse collection of books across all genres. Sign in to start your journey!</p>
+
+        <form>
+            <input type="text" placeholder="Enter Username"><br>
+            <input type="password" placeholder="Enter Password"><br>
+            <button type="submit">Login</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Featured Books</h2>
+        <div class="books">
+            <img src="https://covers.openlibrary.org/b/id/10523366-L.jpg" alt="Book 1">
+            <img src="https://covers.openlibrary.org/b/id/10909258-L.jpg" alt="Book 2">
+            <img src="https://covers.openlibrary.org/b/id/8226191-L.jpg" alt="Book 3">
+            <img src="https://covers.openlibrary.org/b/id/11153234-L.jpg" alt="Book 4">
+        </div>
+    </section>
+</body>
